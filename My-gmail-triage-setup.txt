@@ -1,0 +1,4 @@
+Weight = Certainty × Uniqueness
+Certainty: EXACT 1.00, PROVED 0.95, MEASURED 0.80, OPEN 0, WRONG -1
+Uniqueness: 1 - similarity to everything already eaten
+  First of its kind = 1.00, repeat of an old angle = near 0.05
